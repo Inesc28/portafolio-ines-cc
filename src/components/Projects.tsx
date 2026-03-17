@@ -19,7 +19,7 @@ const projects: Project[] = [
     title: "Tesla Store",
     category: ["Colaboraciones"],
     thumbnail:
-      "./src/assets/tesla.jfif",
+      "/tesla.jfif",
     videoUrl: "https://www.instagram.com/reel/DMyYERSP43k/?igsh=MTJ6cDY0YTVnNm5tNA==",
     description: "Contenido para la marca Tesla Store, mostrando sus productos",
   },
@@ -28,7 +28,7 @@ const projects: Project[] = [
     title: "Salta Park",
     category: ["Colaboraciones"],
     thumbnail:
-      "./src/assets/salta.jfif",
+      "/salta.jfif",
     videoUrl: "https://vt.tiktok.com/ZSuxfGn7o/",
     description: "Contenido UGC para Salta Park",
   },
@@ -37,7 +37,7 @@ const projects: Project[] = [
     title: "InmiJobs - Aqui voy",
     category: ["Creativa"],
     thumbnail:
-      "./src/assets/inmi.jfif",
+      "/inmi.jfif",
     videoUrl: "https://www.instagram.com/reel/DVrz1dNEQ7X/?igsh=MXYwMGc1OG5yeDIyeA==",
     description: "Contenido para InmiJobs proyecto universitario",
   },
@@ -46,7 +46,7 @@ const projects: Project[] = [
     title: "Expocode - CUDI",
     category: ["Creativa"],
     thumbnail:
-      "./src/assets/cudi.jfif",
+      "/cudi.jfif",
     videoUrl: "https://www.instagram.com/reel/DF82Doas7fu/?igsh=ZGo3dmMyY2Y1dzV3",
     description: "Contenido para el evento Expocode de CUDI",
   },
@@ -55,7 +55,7 @@ const projects: Project[] = [
     title: "GRWM - Desfile Rosa Magic Models",
     category: ["Creativa"],
     thumbnail:
-      "./src/assets/magic.jfif",
+      "/magic.jfif",
     videoUrl: "https://www.instagram.com/reel/CkEr8BKgn0Q/?igsh=MWRlejd2OGJndmk1YQ==",
     description: "Asi me arreglo para el desfile rosa de modell magico",
   },

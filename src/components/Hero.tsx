@@ -66,7 +66,7 @@ export default function Hero() {
             }}
           >
             <img
-              src="./src/assets/ines.jfif"
+              src="/ines.jfif"
               alt="Inés Sánchez"
               className="w-[340px] md:w-[380px] rounded-[30px] object-cover"
             />

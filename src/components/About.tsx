@@ -27,7 +27,7 @@ export default function About() {
               <span className="block">
                 Mi superpoder:{" "}
                 <span className="font-black text-rose-500">
-                  Soy una persona creativa y multipotencial:  
+                  Soy una persona creativa y multipotencial:
                 </span>
                 me apasiona explorar, aprender y combinar disciplinas. Hoy esa
                 mezcla se ha convertido en mi sello personal, donde el arte se
@@ -51,7 +51,7 @@ export default function About() {
               <div className="relative bg-white/30 backdrop-blur-xl border border-white/40 rounded-[40px] p-4 shadow-2xl">
                 <div className="w-[350px] h-[500px] rounded-[30px] overflow-hidden">
                   <img
-                    src="./src/assets/sobremi.jfif"
+                    src="/sobremi.jfif"
                     alt="sobre mi"
                     className="w-full h-full object-cover"
                   />
@@ -68,7 +68,8 @@ export default function About() {
             </div>
             <h3 className="text-2xl font-black mb-2">Estilo de vida</h3>
             <p className="font-medium opacity-95">
-              Contenido educativo, GRWM, blogs, lugares, experiencias, estudios en danza
+              Contenido educativo, GRWM, blogs, lugares, experiencias, estudios
+              en danza
             </p>
           </div>
 
